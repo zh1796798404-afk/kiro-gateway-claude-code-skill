@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kiro Gateway Claude Code"
+  short_description: "Configure Kiro Gateway for Claude Code with Opus and web search."
+  default_prompt: "Set up or troubleshoot Kiro Gateway reverse proxy for Claude Code, including Opus model mapping, web search support, switching providers, and verification."
